@@ -47,11 +47,11 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 <select id="prazo"><option>Este mês</option><option>Este ano</option><option>Sonho grande</option></select>
 <button onclick="add()">Plantar sonho (+10 XP)</button></div>
 <div class="card"><h2>✨ Vision board</h2><div id="board"></div></div>
-<div class="card"><p>Sonho sem plano é desejo: transforme em <a href='https://acarolmourad-commits.github.io/asf-desafios/'>desafios semanais</a> e registre o progresso no <a href='https://acarolmourad-commits.github.io/asf-diario/'>Diário</a>.</p></div>
-<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Ganhe XP aqui e veja seu progresso no <a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a>. Explore tudo no <a href="https://acarolmourad-commits.github.io/">Hub ASF</a>.</p></div>
+<div class="card"><p>Sonho sem plano é desejo: transforme em <a href='https://desafios.asf.surf/'>desafios semanais</a> e registre o progresso no <a href='https://diario.asf.surf/'>Diário</a>.</p></div>
+<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Ganhe XP aqui e veja seu progresso no <a href="https://ranking.asf.surf/">ASF Ranking</a>. Explore tudo no <a href="https://asf.surf/">Hub ASF</a>.</p></div>
 </main>
 <div class="xp">⭐ XP: <span id="xp">0</span></div>
-<footer>ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/">asf-app</a></footer>
+<footer>ASF — Associação de Surf Feminino · <a href="https://asf.surf/">asf-app</a></footer>
 <script>
 const XP=()=>parseInt(localStorage.getItem('asf_xp')||'0');
 function addXP(n){localStorage.setItem('asf_xp',XP()+n);document.getElementById('xp').textContent=XP();}
